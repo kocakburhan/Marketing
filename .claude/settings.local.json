@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/VoltAgent/awesome-claude-code-subagents/main/categories/10-research-analysis/search-specialist.md\")",
+      "Bash(curl *)",
+      "Bash(grep -n \"raw\\\\\\\\\" \"D:/Projects/Marketing/setup.bat\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('watcher/watch.py'\\).read\\(\\)\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('watcher/watch.py', encoding='utf-8'\\).read\\(\\)\\)\")",
+      "Bash(python watcher/watch.py --help)",
+      "Bash(python *)",
+      "Bash(dir \"C:\\\\nvm4w\\\\nodejs\")",
+      "Read(//c/Users/kocak/AppData/Local/nvm/v24.1.0/**)",
+      "mcp__searxng__searxng_web_search",
+      "mcp__searxng__web_url_read"
+    ]
+  }
+}

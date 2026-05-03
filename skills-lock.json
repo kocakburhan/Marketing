@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "minimax-docx": {
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github",
+      "skillPath": "skills/minimax-docx/SKILL.md",
+      "computedHash": "a077e3d00e19b793e857461fbd1a5933ac863e4afb08847c5c052ddf8fe28c82"
+    },
+    "minimax-pdf": {
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github",
+      "skillPath": "skills/minimax-pdf/SKILL.md",
+      "computedHash": "b313bfd30ed812a0bdd7fa5fb2a015a9a0a3661e26e6e9ac1ec7e50d8126aae0"
+    },
+    "minimax-xlsx": {
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github",
+      "skillPath": "skills/minimax-xlsx/SKILL.md",
+      "computedHash": "759bdf01a458f10053bb8910621a28f2a086256d261ed1754ec061523ed2e0f9"
+    },
+    "pptx-generator": {
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github",
+      "skillPath": "skills/pptx-generator/SKILL.md",
+      "computedHash": "343583bb7a3286b74f5a9a499089a697242e44cf781319ad547dbc08f3ab7f4c"
+    }
+  }
+}
